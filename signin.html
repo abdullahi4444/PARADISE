@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign In | Hotel Paradise</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="logo.png">
+    <style>
+        body {
+            background-color: #fafafa;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        .signin-wrapper {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <img src="logo.png" alt="Hotel Paradise Logo">
+                <h1>PARADISE</h1>
+            </div>
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="menu-button">Menu</label>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="rooms.html">Rooms</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="sign-in">
+                <a href="index.html" class="btn btn-outline" style="border-color: #ddd; color: #666;">Back to Home</a>
+            </div>
+        </div>
+    </header>
+
+    <div class="signin-wrapper" style="margin-top: 100px; margin-bottom: 50px;">
+        <div class="form-container" style="margin: 0; width: 100%;">
+            <div class="section-title" style="margin-bottom: 30px;">
+                <h2 style="font-size: 2rem;">Welcome Back</h2>
+                <p style="color: #666666; margin-top: 10px;">Please enter your details to access your account.
+                </p>
+            </div>
+            <form action="#">
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="e.g. name@example.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" placeholder="••••••••" required>
+                </div>
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+                    <label style="display: flex; align-items: center; gap: 8px; font-weight: 400; cursor: pointer;">
+                        <input type="checkbox" style="width: auto;"> Remember me
+                    </label>
+                    <a href="#" style="font-size: 0.85rem; color: #c5a059;">Forgot password?</a>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%; border: none;">Sign In</button>
+            </form>
+            <p style="text-align: center; margin-top: 30px; font-size: 0.9rem; color: #666666;">
+                Don't have an account? <a href="#" style="color: #c5a059; font-weight: 600;">Create
+                    account</a>
+            </p>
+        </div>
+    </div>
+
+    <footer style="padding: 40px 5% 20px;">
+        <div class="copyright">
+            <p>&copy; 2026 Hotel Paradise Luxury. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+
+</html>
